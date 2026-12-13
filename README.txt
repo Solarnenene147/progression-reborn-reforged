@@ -1,46 +1,54 @@
+# Progression Reborn Reforged
 
-Source installation information for modders
--------------------------------------------
-This code follows the Minecraft Forge installation methodology. It will apply
-some small patches to the vanilla MCP source code, giving you and it access 
-to some of the data and functions you need to build a successful mod.
+<p align="center">
+  A Forge port of Progression Reborn for Minecraft 1.20.1.
+</p>
 
-Note also that the patches are built against "un-renamed" MCP source code (aka
-SRG Names) - this means that you will not be able to read them directly against
-normal code.
+<p align="center">
+  <img src="https://img.shields.io/badge/Minecraft-1.20.1-62A744?style=flat-square&logo=minecraft&logoColor=white" alt="Minecraft 1.20.1">
+  <img src="https://img.shields.io/badge/Mod%20Loader-Forge-orange?style=flat-square" alt="Forge">
+  <img src="https://img.shields.io/badge/Status-Development-blue?style=flat-square" alt="Development">
+</p>
 
-Setup Process:
-==============================
+---
 
-Step 1: Open your command-line and browse to the folder where you extracted the zip file.
+## About
 
-Step 2: You're left with a choice.
-If you prefer to use Eclipse:
-1. Run the following command: `./gradlew genEclipseRuns`
-2. Open Eclipse, Import > Existing Gradle Project > Select Folder 
-   or run `gradlew eclipse` to generate the project.
+**Progression Reborn Reforged** is a community port of [Progression Reborn](https://modrinth.com/mod/progression-reborn) for Minecraft Forge 1.20.1.
 
-If you prefer to use IntelliJ:
-1. Open IDEA, and import project.
-2. Select your build.gradle file and have it import.
-3. Run the following command: `./gradlew genIntellijRuns`
-4. Refresh the Gradle Project in IDEA if required.
+This project aims to bring the original progression experience to Forge players while preserving the core mechanics of the original mod.
 
-If at any point you are missing libraries in your IDE, or you've run into problems you can 
-run `gradlew --refresh-dependencies` to refresh the local cache. `gradlew clean` to reset everything 
-(this does not affect your code) and then start the process again.
+## Compatibility
 
-Mapping Names:
-=============================
-By default, the MDK is configured to use the official mapping names from Mojang for methods and fields 
-in the Minecraft codebase. These names are covered by a specific license. All modders should be aware of this
-license, if you do not agree with it you can change your mapping names to other crowdsourced names in your 
-build.gradle. For the latest license text, refer to the mapping file itself, or the reference copy here:
-https://github.com/MinecraftForge/MCPConfig/blob/master/Mojang.md
+| Requirement | Version |
+|---|---|
+| Minecraft | 1.20.1 |
+| Mod Loader | Forge |
+| Java | 17 |
 
-Additional Resources: 
-=========================
-Community Documentation: https://docs.minecraftforge.net/en/1.20.1/gettingstarted/
-LexManos' Install Video: https://youtu.be/8VEdtQLuLO0
-Forge Forums: https://forums.minecraftforge.net/
-Forge Discord: https://discord.minecraftforge.net/
+## Installation
+
+1. Install Minecraft Forge for version **1.20.1**.
+2. Download the mod `.jar` file.
+3. Place the file into your Minecraft `mods` folder.
+4. Launch Minecraft with the Forge profile.
+
+## Credits
+
+- **Original Mod:** [Progression Reborn](https://modrinth.com/mod/progression-reborn)
+- **Original Creator:** Rebel459
+- **Forge Port & Maintenance:** SolartheDev
+
+All credit for the original concept and assets belongs to their respective creators.
+
+## Disclaimer
+
+This is an unofficial community port and is not affiliated with or endorsed by the original creator.
+
+---
+
+<p align="center">
+  <b>Rebuilding progression, one tier at a time.</b>
+  <br>
+  Developed with passion by <a href="https://github.com/Solarnenene147">SolartheDev</a>.
+</p>
