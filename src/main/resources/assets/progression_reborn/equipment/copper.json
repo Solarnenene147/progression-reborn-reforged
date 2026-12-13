@@ -1,0 +1,19 @@
+{
+  "layers": {
+    "horse_body": [
+      {
+        "texture": "progression_reborn:copper"
+      }
+    ],
+    "humanoid": [
+      {
+        "texture": "progression_reborn:copper"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "progression_reborn:copper"
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "net.legacy.progression_reborn.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "progression_reborn.refmap.json",
+  "mixins": [
+    "AnvilMenuAccessor",
+    "AnvilMenuMixin",
+    "ArmorMaterialsMixin",
+    "PlayerMixin",
+    "TiersMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
