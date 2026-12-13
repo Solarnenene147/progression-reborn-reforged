@@ -21,10 +21,10 @@ This project aims to bring the original progression experience to Forge players 
 ## Compatibility
 
 | Requirement | Version |
-|---|---|
-| Minecraft | 1.20.1 |
-| Mod Loader | Forge |
-| Java | 17 |
+| ----------- | ------- |
+| Minecraft   | 1.20.1  |
+| Mod Loader  | Forge   |
+| Java        | 17      |
 
 ## Installation
 
